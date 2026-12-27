@@ -10,7 +10,7 @@ Starting out and building practical proof-of-work projects to earn a **paid inte
 ## Links
 - **Portfolio:** https://sabari-vish.github.io/portfolio *(enable GitHub Pages in `portfolio` repo settings)*
 - **Email:** `sabarijlearner@gmail.com`
-- **LinkedIn:** `[Add your LinkedIn URL]`
+- **LinkedIn:** [linkedin.com/in/sabariofficial](https://www.linkedin.com/in/sabariofficial/)
 
 ## Featured Work
 - **[portfolio](https://github.com/Sabari-Vish/portfolio)** — Fast, accessible single-page portfolio built with semantic HTML and CSS.
